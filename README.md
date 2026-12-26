@@ -49,9 +49,9 @@ Paid GHS 85.00 via Mastercard Card [ending in 4821]
 ```
 
 ### Q4 — Abstraction
-
 ```text
---------------------------------------------------
+REPORT: Semester Course Standing
+
 1. DCIT 201 — Score: 84.5 (PASS)
 2. DCIT 203 — Score: 72 (PASS)
 3. MATH 223 — Score: 45 (RETAKE)
